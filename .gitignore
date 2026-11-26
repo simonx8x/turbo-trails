@@ -1,0 +1,7 @@
+# Online-Profile des lokalen Servers (gehören nicht ins Repository)
+server/data/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

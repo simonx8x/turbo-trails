@@ -1,0 +1,8 @@
+# Einheitliche Zeilenenden (LF) auf Windows, GitHub und dem Linux-Server
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.webp binary
+*.ogg binary
+*.mp3 binary
+*.woff2 binary

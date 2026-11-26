@@ -1,0 +1,22 @@
+# Render.com Blueprint – wird beim Verbinden des GitHub-Repos automatisch erkannt.
+# Jeder Push auf den Branch "main" veröffentlicht automatisch eine neue Version.
+services:
+  - type: web
+    name: turbo-trails
+    runtime: node
+    plan: free            # gratis; schläft bei Inaktivität ein. "starter" läuft dauerhaft.
+    buildCommand: "echo kein Build nötig"
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_DIR
+        value: /var/data
+    # Dauerhafter Speicher für Online-Profile (Rating, Siege). Nur in bezahlten Tarifen verfügbar.
+    # Zum Aktivieren: plan auf "starter" setzen und die folgenden Zeilen einkommentieren.
+    # disk:
+    #   name: turbo-trails-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
