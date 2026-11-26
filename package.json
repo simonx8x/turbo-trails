@@ -1,6 +1,6 @@
 {
   "name": "moto-gruenland",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Turbo Trails – 2D-Motorrad-Rennspiel mit Physik, 10 Motorrädern, Grünland-Welt und Online-1v1",
   "type": "module",
   "private": true,
@@ -11,6 +11,6 @@
     "test:mp": "node tests/multiplayer.test.mjs"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   }
 }

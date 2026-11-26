@@ -11,7 +11,7 @@ services:
     autoDeploy: true
     envVars:
       - key: NODE_VERSION
-        value: "20"
+        value: "22"
       - key: DATA_DIR
         value: /var/data
     # Dauerhafter Speicher für Online-Profile (Rating, Siege). Nur in bezahlten Tarifen verfügbar.

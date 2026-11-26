@@ -55,7 +55,7 @@ export default {
     { t: 'bridge', len: 24, depth: 4, sag: 0.5, items: [{ type: 'coins', at: 2, n: 10, sp: 2, h: 1.3 }] },
     { t: 'slope', len: 22, rise: 3 },
     { t: 'hills', len: 42, amp: 1.5, count: 2, items: [{ type: 'coins', at: 4, n: 10, sp: 3.6, h: 1.2 }] },
-    { t: 'flat', len: 30, surf: 'dirt', items: [{ type: 'log', at: 6, r: 0.24 }, { type: 'log', at: 24, r: 0.24 }, { type: 'coins', at: 14, n: 3, sp: 1, h: 1.9 }] },
+    { t: 'flat', len: 30, surf: 'dirt', items: [{ type: 'log', at: 8, r: 0.24 }, { type: 'coins', at: 14, n: 3, sp: 1, h: 1.9 }] },
     { t: 'bridge', len: 22, depth: 5, sag: 0.45, items: [{ type: 'coins', at: 2, n: 9, sp: 2, h: 1.3 }] },
     { t: 'flat', len: 40, items: [{ type: 'speed', at: 4 }, { type: 'coins', at: 14, n: 9, sp: 2 }] },
   ],
